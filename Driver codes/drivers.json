@@ -1,0 +1,2215 @@
+{
+    "hasMore": true,
+    "limit": 25,
+    "count": 25,
+    "offset": 0,
+    "items": [
+        {
+            "driverXid": "ANWAR ALI ABD EL HAMID",
+            "dateOfBirth": {
+                "value": "1973-12-30"
+            },
+            "workRegionGid": "CREW.ALEXANDRIA",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-08-01"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 227590,
+            "endDate": {
+                "value": "2024-11-01"
+            },
+            "domainName": "CREW",
+            "attribute4": "50",
+            "attribute5": "27312300201079",
+            "attribute8": "غير مثبت",
+            "attribute9": "انور على عبد الحميد محمد موسى",
+            "attribute10": "1206017446",
+            "attributeNumber1": 2187.0,
+            "attributeDate2": {
+                "value": "2029-03-22T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T18:54:40Z"
+            },
+            "insertDate": {
+                "value": "2023-08-02T13:21:03Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID/statuses"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ANWAR%20ALI%20ABD%20EL%20HAMID"
+                }
+            ]
+        },
+        {
+            "driverXid": "NASR MOHAMED NASR EL SAKKA",
+            "dateOfBirth": {
+                "value": "1981-04-15"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2020-01-02"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 451648,
+            "domainName": "CREW",
+            "attribute4": "43",
+            "attribute5": "28104151501791",
+            "attribute8": "مثبت",
+            "attribute9": "نصر محمد نصر السقا",
+            "attribute10": "1008180052",
+            "attributeNumber1": 1625.0,
+            "attributeDate2": {
+                "value": "2028-12-14T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T13:59:48Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.NASR%20MOHAMED%20NASR%20EL%20SAKKA"
+                }
+            ]
+        },
+        {
+            "driverXid": "HESHAM RAMADAN AHMED",
+            "dateOfBirth": {
+                "value": "1975-08-24"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.HESHAM%20RAMADAN%20AHMED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-04-22"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 445650,
+            "domainName": "CREW",
+            "attribute4": "49",
+            "attribute5": "27508240201998",
+            "attribute8": "غير مثبت",
+            "attribute9": "هشام رمضان احمد عبد القادر",
+            "attribute10": "1093873006",
+            "attributeNumber1": 2230.0,
+            "attributeDate2": {
+                "value": "2026-05-20T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HESHAM%20RAMADAN%20AHMED"
+                }
+            ]
+        },
+        {
+            "driverXid": "TAREK SAID",
+            "dateOfBirth": {
+                "value": "1982-03-25"
+            },
+            "workRegionGid": "CREW.ALEXANDRIA",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.TAREK%20SAID"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2024-07-21"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 462641,
+            "domainName": "CREW",
+            "attribute4": "42",
+            "attribute5": "28203250202052",
+            "attribute8": "غير مثبت",
+            "attribute9": "طارق سعيد عبدالمنعم حنفى",
+            "attribute10": "1225194707",
+            "attributeNumber1": 1470.0,
+            "attributeDate2": {
+                "value": "2026-07-11T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-13T23:00:34Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.TAREK%20SAID"
+                }
+            ]
+        },
+        {
+            "driverXid": "HOSSAM ELDEN SAID",
+            "dateOfBirth": {
+                "value": "1977-12-22"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.HOSSAM%20ELDEN%20SAID"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2010-01-11"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 452666,
+            "domainName": "CREW",
+            "attribute4": "46",
+            "attribute5": "27712220200851",
+            "attribute7": "2",
+            "attribute8": "مثبت",
+            "attribute9": "حسام الدين سعيد محمد",
+            "attribute10": "1201714828",
+            "attributeNumber1": 1191.0,
+            "attributeDate2": {
+                "value": "2028-05-17T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.HOSSAM%20ELDEN%20SAID"
+                }
+            ]
+        },
+        {
+            "driverXid": "MOHAMED SAID MOHAMED",
+            "dateOfBirth": {
+                "value": "1968-06-18"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MOHAMED%20SAID%20MOHAMED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2007-07-28"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": true,
+            "driverAssignmentSeqNum": 462616,
+            "domainName": "CREW",
+            "attribute4": "56",
+            "attribute5": "26806180200552",
+            "attribute8": "مثبت",
+            "attribute9": "محمد سعيد محمد أحمد عقاب",
+            "attribute10": "1222889716",
+            "attributeNumber1": 1117.0,
+            "attributeDate2": {
+                "value": "2027-09-07T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20SAID%20MOHAMED"
+                }
+            ]
+        },
+        {
+            "driverXid": "MOHAMED MOHAMED ELSAYED ZWAIN",
+            "dateOfBirth": {
+                "value": "1962-10-03"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2014-09-01"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": true,
+            "domainName": "CREW",
+            "attribute2": "ش محمد حسن الجزار - درباله",
+            "attribute4": "62",
+            "attribute5": "26210031701719",
+            "attribute8": "معاش",
+            "attribute9": "محمد محمد السيد زوين",
+            "attribute10": "1003433327",
+            "attributeNumber1": 6376.0,
+            "attributeDate2": {
+                "value": "2027-06-05T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MOHAMED%20ELSAYED%20ZWAIN"
+                }
+            ]
+        },
+        {
+            "driverXid": "MAHMOUD MADKOUR AHMED",
+            "dateOfBirth": {
+                "value": "1962-12-15"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MAHMOUD%20MADKOUR%20AHMED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2005-06-11"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 388697,
+            "domainName": "CREW",
+            "attribute4": "61",
+            "attribute5": "26212150200194",
+            "attribute8": "معاش",
+            "attribute9": "محمود مدكور احمد مدكور",
+            "attribute10": "1277717612",
+            "attributeNumber1": 6422.0,
+            "attributeDate2": {
+                "value": "2027-12-15T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20MADKOUR%20AHMED"
+                }
+            ]
+        },
+        {
+            "driverXid": "AHMED IBRAHIM ANWAR",
+            "dateOfBirth": {
+                "value": "1978-07-20"
+            },
+            "workRegionGid": "CREW.ALEXANDRIA",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.AHMED%20IBRAHIM%20ANWAR"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2018-01-10"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 436626,
+            "domainName": "CREW",
+            "attribute4": "46",
+            "attribute5": "27807200200619",
+            "attribute8": "مثبت",
+            "attribute9": "احمد ابراهيم انور محمود",
+            "attribute10": "1226132256",
+            "attributeNumber1": 1436.0,
+            "attributeDate2": {
+                "value": "2026-02-05T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20IBRAHIM%20ANWAR"
+                }
+            ]
+        },
+        {
+            "driverXid": "KAREM ELARABY",
+            "dateOfBirth": {
+                "value": "1984-09-18"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.KAREM%20ELARABY"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2022-10-27"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 444640,
+            "domainName": "CREW",
+            "attribute4": "40",
+            "attribute5": "28409180201875",
+            "attribute8": "مثبت",
+            "attribute9": "كارم العربى محمد رمضان",
+            "attribute10": "1276337504",
+            "attributeNumber1": 1680.0,
+            "attributeDate2": {
+                "value": "2026-05-25T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KAREM%20ELARABY"
+                }
+            ]
+        },
+        {
+            "driverXid": "KHALED ELSAYED",
+            "dateOfBirth": {
+                "value": "1965-10-13"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.KHALED%20ELSAYED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2021-03-08"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "domainName": "CREW",
+            "attribute9": "خالد السيد خالد أمين",
+            "attributeNumber1": 1860.0,
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED/powerUnits"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHALED%20ELSAYED"
+                }
+            ]
+        },
+        {
+            "driverXid": "ABDULLAH ABDELHAMED",
+            "dateOfBirth": {
+                "value": "1988-02-16"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.ABDULLAH%20ABDELHAMED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-03-24"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 446657,
+            "domainName": "CREW",
+            "attribute4": "36",
+            "attribute5": "28802161804058",
+            "attribute8": "مثبت",
+            "attribute9": "عبد الله عبدالحميد عبد الله ابراهيم",
+            "attribute10": "1274274238",
+            "attributeNumber1": 1639.0,
+            "attributeDate2": {
+                "value": "2027-08-08T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABDULLAH%20ABDELHAMED"
+                }
+            ]
+        },
+        {
+            "driverXid": "AMR AHMED MOHAMED GAD",
+            "dateOfBirth": {
+                "value": "1979-03-27"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.AMR%20AHMED%20MOHAMED%20GAD"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2020-11-06"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 450656,
+            "domainName": "CREW",
+            "attribute4": "45",
+            "attribute5": "27903270200151",
+            "attribute8": "مثبت",
+            "attribute9": "عمرو احمد محمد احمد جاد",
+            "attribute10": "1284347998",
+            "attributeNumber1": 1619.0,
+            "attributeDate2": {
+                "value": "2028-07-08T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AMR%20AHMED%20MOHAMED%20GAD"
+                }
+            ]
+        },
+        {
+            "driverXid": "MAHMOUD ABDO ELSAYED HAREEDY",
+            "dateOfBirth": {
+                "value": "1956-05-20"
+            },
+            "workRegionGid": "ALL",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2010-06-11"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 450682,
+            "domainName": "CREW",
+            "attribute4": "68",
+            "attribute5": "256052002004150",
+            "attribute8": "معاش",
+            "attribute9": "محمود عبده السيد هريدى",
+            "attribute10": "1226659441",
+            "attributeNumber1": 5579.0,
+            "attributeDate2": {
+                "value": "2025-07-17T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20ABDO%20ELSAYED%20HAREEDY"
+                }
+            ]
+        },
+        {
+            "driverXid": "MOHAMED MAHMOUD ABAAS",
+            "dateOfBirth": {
+                "value": "1991-02-06"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MOHAMED%20MAHMOUD%20ABAAS"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2021-01-08"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 390648,
+            "domainName": "CREW",
+            "attribute4": "33",
+            "attribute5": "29102060200951",
+            "attribute8": "مثبت",
+            "attribute9": "محمد محمود عباس محمد",
+            "attribute10": "1225247720",
+            "attributeNumber1": 1653.0,
+            "attributeDate2": {
+                "value": "2027-07-14T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-13T10:57:54Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20MAHMOUD%20ABAAS"
+                }
+            ]
+        },
+        {
+            "driverXid": "KHAMEES ELSAYED",
+            "dateOfBirth": {
+                "value": "1970-05-28"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.KHAMEES%20ELSAYED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2021-10-16"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 386648,
+            "domainName": "CREW",
+            "attribute4": "54",
+            "attribute5": "27005280201271",
+            "attribute8": "مثبت",
+            "attribute9": "خميس السيد رجب عمر",
+            "attribute10": "1276474426",
+            "attributeNumber1": 1256.0,
+            "attributeDate2": {
+                "value": "2028-10-22T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:39Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.KHAMEES%20ELSAYED"
+                }
+            ]
+        },
+        {
+            "driverXid": "RIDA MOSTAFA",
+            "dateOfBirth": {
+                "value": "1972-10-28"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.RIDA%20MOSTAFA"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2021-09-12"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 442664,
+            "domainName": "CREW",
+            "attribute4": "52",
+            "attribute5": "27210280201754",
+            "attribute8": "مثبت",
+            "attribute9": "رضا مصطفى محمد عبد الحافظ",
+            "attribute10": "1274323408",
+            "attributeNumber1": 1710.0,
+            "attributeDate2": {
+                "value": "2028-06-19T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:40Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.RIDA%20MOSTAFA"
+                }
+            ]
+        },
+        {
+            "driverXid": "MOHAMED BADR ALI",
+            "dateOfBirth": {
+                "value": "1989-10-14"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MOHAMED%20BADR%20ALI"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2022-04-09"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": true,
+            "domainName": "CREW",
+            "attribute9": "محمد بدر على",
+            "attribute10": "1018363759",
+            "attributeNumber1": 6971.0,
+            "attributeDate2": {
+                "value": "2028-03-11T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-06-03T14:00:40Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI/statuses"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MOHAMED%20BADR%20ALI"
+                }
+            ]
+        },
+        {
+            "driverXid": "MAGDY MOHAMED BASIONY",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAGDY%20MOHAMED%20BASIONY/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MAGDY%20MOHAMED%20BASIONY"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "domainName": "CREW",
+            "attribute9": "مجدي محمد بسيوني",
+            "attributeNumber1": 2231.0,
+            "attributeDate2": {
+                "value": "2026-06-12T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-12T23:00:43Z"
+            },
+            "insertDate": {
+                "value": "2023-11-21T13:29:13Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAGDY%20MOHAMED%20BASIONY/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAGDY%20MOHAMED%20BASIONY/statuses"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAGDY%20MOHAMED%20BASIONY"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAGDY%20MOHAMED%20BASIONY"
+                }
+            ]
+        },
+        {
+            "driverXid": "YASSER HOSNY ALY",
+            "dateOfBirth": {
+                "value": "1974-08-22"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.YASSER%20HOSNY%20ALY"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2022-06-27"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 455640,
+            "domainName": "CREW",
+            "attribute4": "50",
+            "attribute5": "27408220201598",
+            "attribute8": "مثبت",
+            "attribute9": "ياسر حسني علي",
+            "attribute10": "1201539038",
+            "attributeNumber1": 1809.0,
+            "attributeDate2": {
+                "value": "2028-08-16T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2023-01-02T12:32:43Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.YASSER%20HOSNY%20ALY"
+                }
+            ]
+        },
+        {
+            "driverXid": "ABD EL FATTAH SOLAIMAN BASIONY",
+            "dateOfBirth": {
+                "value": "1982-08-26"
+            },
+            "workRegionGid": "CREW.ALEXANDRIA",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2022-03-11"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": true,
+            "driverAssignmentSeqNum": 456697,
+            "domainName": "CREW",
+            "attribute4": "42",
+            "attribute5": "28208260202257",
+            "attribute8": "مثبت",
+            "attribute9": "عبد الفتاح سليمان بسيوني سليمان",
+            "attribute10": "1277006260",
+            "attributeNumber1": 1908.0,
+            "attributeDate2": {
+                "value": "2027-07-27T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2023-01-02T12:29:23Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ABD%20EL%20FATTAH%20SOLAIMAN%20BASIONY"
+                }
+            ]
+        },
+        {
+            "driverXid": "MAHMOUD EL KASHEF EL ZOQM",
+            "dateOfBirth": {
+                "value": "1992-12-27"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-06-04"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 451639,
+            "domainName": "CREW",
+            "attribute4": "31",
+            "attribute5": "29212272600917",
+            "attribute8": "مثبت",
+            "attribute9": "محمود الكاشف الزقم قبيصي",
+            "attribute10": "1277934236",
+            "attributeNumber1": 1861.0,
+            "attributeDate2": {
+                "value": "2025-09-05T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2022-09-29T15:09:09Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.MAHMOUD%20EL%20KASHEF%20EL%20ZOQM"
+                }
+            ]
+        },
+        {
+            "driverXid": "ASHRAF KOTB",
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.ASHRAF%20KOTB"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-01-21"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 211927,
+            "domainName": "CREW",
+            "attribute9": "اشرف قطب عبدربه",
+            "attribute10": "1027454631",
+            "attributeNumber1": 2157.0,
+            "attributeDate2": {
+                "value": "2026-05-15T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2023-01-21T11:57:58Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB/assignments"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.ASHRAF%20KOTB"
+                }
+            ]
+        },
+        {
+            "driverXid": "SALEH MOSAAD HAMED",
+            "dateOfBirth": {
+                "value": "1990-03-03"
+            },
+            "contact": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/contact"
+                    },
+                    {
+                        "rel": "canonical",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/contacts/CREW.SALEH%20MOSAAD%20HAMED"
+                    }
+                ]
+            },
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "adjHireDate": {
+                "value": "2023-08-24"
+            },
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "driverAssignmentSeqNum": 445622,
+            "domainName": "CREW",
+            "attribute4": "34",
+            "attribute5": "29003031803657",
+            "attribute8": "غير مثبت",
+            "attribute9": "صالح مسعد حامد زيد ابراهيم",
+            "attribute10": "1208108531",
+            "attributeNumber1": 1964.0,
+            "attributeDate2": {
+                "value": "2028-07-21T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:01Z"
+            },
+            "insertDate": {
+                "value": "2023-08-28T09:11:19Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/statuses"
+                    }
+                ]
+            },
+            "powerUnits": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/powerUnits"
+                    }
+                ]
+            },
+            "assignments": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/assignments"
+                    }
+                ]
+            },
+            "refnums": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED/refnums"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.SALEH%20MOSAAD%20HAMED"
+                }
+            ]
+        },
+        {
+            "driverXid": "AHMED LOTFY HASSAN",
+            "firstName": "AHMED",
+            "lastName": "LOTFY",
+            "rateOfferingGid": "CREW.SHIP-CREW BUY",
+            "resourceType": "E",
+            "useHosHistory": false,
+            "driverTypeGid": "CREW.INTERNAL",
+            "isActive": false,
+            "domainName": "CREW",
+            "attribute9": "احمد لطفى حسن",
+            "attribute10": "1276661750",
+            "attributeNumber1": 2058.0,
+            "attributeDate2": {
+                "value": "2028-07-06T08:00:00Z"
+            },
+            "updateDate": {
+                "value": "2026-06-10T19:05:02Z"
+            },
+            "insertDate": {
+                "value": "2023-03-13T13:45:38Z"
+            },
+            "driverCdls": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20LOTFY%20HASSAN/driverCdls"
+                    }
+                ]
+            },
+            "statuses": {
+                "links": [
+                    {
+                        "rel": "self",
+                        "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20LOTFY%20HASSAN/statuses"
+                    }
+                ]
+            },
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20LOTFY%20HASSAN"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers/CREW.AHMED%20LOTFY%20HASSAN"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "next",
+            "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers?q=attributeNumber1%20pr&offset=25"
+        },
+        {
+            "rel": "self",
+            "href": "https://otmgtm-caccterrj.otmgtm.eu-frankfurt-1.ocs.oraclecloud.com:443/logisticsRestApi/resources-int/v2/drivers"
+        }
+    ]
+}
