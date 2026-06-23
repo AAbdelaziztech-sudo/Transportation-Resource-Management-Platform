@@ -8,6 +8,16 @@
 
 **Input**: User description: "Create a specification from `OTM Transportation Resource Management.md` for an enterprise-grade Transportation Resource Management Platform integrated with Oracle Transportation Management Cloud."
 
+## Clarifications
+
+### Session 2026-06-23
+
+- Q: What should count as the first buildable release scope for planning? -> A: First release includes secure access, resource foundation, OTM driver synchronization, driver data quality, audit, and basic driver reporting.
+- Q: How should synchronization handle drivers with missing or duplicate HR Driver Code or duplicate license values? -> A: Reject the entire synchronization run if any driver has missing/duplicate HR Driver Code or duplicate license values.
+- Q: Should the first release write updates back to OTM? -> A: First release is read-only from OTM; no driver updates, activations, or deactivations are written back.
+- Q: What basic driver reporting must be included in the first release? -> A: Active drivers, rejected sync runs, data-quality exceptions, and license expiry.
+- Q: Which driver synchronization modes must be included in the first release? -> A: Manual driver synchronization plus scheduled nightly full synchronization.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Establish Secure Platform Access (Priority: P1)
@@ -32,13 +42,13 @@ Tracking, HR, Operations, and Technology teams need the platform to maintain a r
 
 **Why this priority**: Driver master data is the first implementation phase and is required for attendance, KPI, payroll, assignments, reporting, and compliance.
 
-**Independent Test**: Can be tested by running a driver synchronization and verifying that only valid operational drivers are imported, duplicates are rejected or flagged, and synchronization results are auditable.
+**Independent Test**: Can be tested by running a driver synchronization and verifying that valid operational drivers are imported only when the full run passes driver data quality checks, invalid runs are rejected, and synchronization results are auditable.
 
 **Acceptance Scenarios**:
 
 1. **Given** OTM contains drivers with populated HR Driver Code values, **When** a driver synchronization runs, **Then** those drivers are available in the platform with their core identity, contact, license, type, and active status details.
-2. **Given** an OTM driver has no HR Driver Code, **When** synchronization runs, **Then** the driver is excluded or flagged according to the driver data quality rule.
-3. **Given** two driver records have the same HR Driver Code or license number, **When** synchronization or validation runs, **Then** the platform prevents duplicate active master data from being accepted silently.
+2. **Given** an OTM driver has no HR Driver Code, **When** synchronization runs, **Then** the entire synchronization run is rejected and no records from that run become operational.
+3. **Given** two driver records have the same HR Driver Code or license number, **When** synchronization or validation runs, **Then** the entire synchronization run is rejected and no records from that run become operational.
 4. **Given** a driver is deactivated, **When** the deactivation is reflected in the platform, **Then** the change is traceable with an audit record.
 
 ---
@@ -124,7 +134,8 @@ Management users need dashboards and reports for active drivers, license expiry,
 ### Edge Cases
 
 - OTM synchronization returns no eligible drivers.
-- OTM synchronization returns duplicate HR Driver Code or duplicate license values.
+- OTM synchronization returns duplicate HR Driver Code, duplicate license values, or missing HR Driver Codes and the synchronization run must be rejected.
+- OTM synchronization returns a mix of valid drivers and invalid drivers; no records from that run become operational until the invalid source data is corrected.
 - A driver is inactive in OTM but has active attendance, KPI, payroll, or assignment records in the platform.
 - A user attempts to process payroll before attendance or KPI approval is complete.
 - A bulk attendance upload includes invalid driver codes, invalid dates, duplicate rows, or unsupported attendance types.
@@ -140,9 +151,11 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **FR-002**: System MUST enforce role-based access for Administrator, HR, Operations, Finance, Tracking, Management, and Read Only users.
 - **FR-003**: System MUST model drivers, trucks, power units, trailers, equipment, vendors, and fleet assets as transportation resources.
 - **FR-004**: System MUST support adding future resource categories without redesigning the resource model.
+- **FR-004a**: The first buildable release MUST include secure access, resource foundation, OTM driver synchronization, driver data quality controls, audit, and basic driver reporting.
 - **FR-005**: System MUST synchronize driver master data from OTM as the first operational resource.
+- **FR-005a**: The first buildable release MUST treat OTM as read-only and MUST NOT write driver updates, activations, or deactivations back to OTM.
 - **FR-006**: System MUST store driver identity, HR Driver Code, Arabic name, mobile number, license number, license expiry date, driver type, and active status when available from the source.
-- **FR-007**: System MUST prevent or flag duplicate driver master records based on HR Driver Code and license number.
+- **FR-007**: System MUST reject the entire driver synchronization run when any driver in the run has a missing HR Driver Code, duplicate HR Driver Code, or duplicate license number.
 - **FR-008**: System MUST keep a traceable audit record for driver activation, deactivation, and master data changes.
 - **FR-009**: Users MUST be able to record daily attendance for active drivers.
 - **FR-010**: Users MUST be able to bulk upload attendance records and receive row-level validation results.
@@ -157,7 +170,9 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **FR-019**: System MUST manage assignment relationships including Driver to Truck, Driver to Power Unit, Truck to Shipment, and Driver to Shipment.
 - **FR-020**: System MUST detect assignment conflicts and retain assignment history.
 - **FR-021**: System MUST provide operational, fleet, and management reports for attendance, KPIs, active drivers, license expiry, truck availability, utilization, assignment efficiency, payroll trends, resource utilization, and compliance metrics.
+- **FR-021a**: First-release basic driver reporting MUST include active drivers, rejected synchronization runs, data-quality exceptions, and license expiry.
 - **FR-022**: System MUST provide full, incremental, manual, and recoverable synchronization modes for OTM-connected resources.
+- **FR-022a**: First-release driver synchronization MUST support manual synchronization and scheduled nightly full synchronization.
 - **FR-023**: System MUST allow failed integration events to be reviewed and replayed by authorized users.
 - **FR-024**: System MUST maintain audit records for login, data change, approval, API, and integration events.
 - **FR-025**: System MUST provide monitoring evidence for security events and operational failures.
@@ -172,7 +187,7 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **KPI Result**: A calculated driver performance result for a period, category, adjustment, approval state, and history.
 - **Payroll Snapshot**: A retained payroll preparation record for a period based on approved attendance and KPI inputs.
 - **Assignment**: A relationship between resources, such as driver-to-truck or driver-to-shipment, including current state and history.
-- **Synchronization Execution**: A record of a resource synchronization run, including timing, counts, status, and errors.
+- **Synchronization Execution**: A record of a resource synchronization run, including timing, counts, status, rejection reason, and errors.
 - **Audit Event**: A trace record for identity, data change, approval, API, integration, or security-relevant activity.
 
 ### Business Rules *(mandatory when domain behavior is affected)*
@@ -180,7 +195,7 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **BR-001**: Drivers represent the first implementation phase, but the platform MUST remain a transportation resource platform rather than a driver-only system.
 - **BR-002**: HR Driver Code MUST be unique for driver master data.
 - **BR-003**: License number MUST be unique for driver master data.
-- **BR-004**: Duplicate drivers MUST be prohibited or explicitly flagged for resolution before operational use.
+- **BR-004**: Duplicate or missing driver identity data MUST block the entire driver synchronization run before any records from that run become operational.
 - **BR-005**: Driver deactivation MUST preserve an audit trail and MUST NOT silently remove historical attendance, KPI, payroll, or assignment records.
 - **BR-006**: Only approved attendance data MAY be used for payroll preparation.
 - **BR-007**: Only approved KPI data MAY be used for payroll preparation.
@@ -195,8 +210,10 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **OTM-003**: Synchronization MUST define mapper behavior, retry policy, failed payload storage, and manual replay.
 - **OTM-004**: Driver synchronization MUST filter to populated HR Driver Code (`attributeNumber1 pr`) unless this feature documents an approved alternative.
 - **OTM-005**: The platform MUST support reading OTM drivers, shipments, power units, equipment, service providers, invoices, and orders when those resource phases are enabled.
-- **OTM-006**: The platform MUST support controlled write-back or update workflows for driver updates, driver activation, driver deactivation, and resource updates when approved by role and audit policy.
+- **OTM-006**: The first buildable release MUST NOT write updates to OTM; controlled write-back or update workflows for driver updates, driver activation, driver deactivation, and resource updates are deferred to later approved phases.
 - **OTM-007**: Every synchronization execution MUST record start time, end time, resource type, records retrieved, records created, records updated, and errors encountered.
+- **OTM-008**: Driver synchronization MUST commit no driver records from a run when missing HR Driver Code, duplicate HR Driver Code, or duplicate license number exceptions are detected in that run.
+- **OTM-009**: First-release driver synchronization MUST include manual execution and scheduled nightly full synchronization; incremental synchronization is deferred to a later approved phase.
 
 ### Security Requirements *(mandatory)*
 
@@ -213,6 +230,7 @@ Management users need dashboards and reports for active drivers, license expiry,
 - **AUD-002**: Audit records MUST include actor, timestamp, action, target record, before/after values where applicable, result, and correlation reference where available.
 - **AUD-003**: Attendance corrections, KPI adjustments, payroll snapshot generation, driver deactivation, and assignment changes MUST preserve approval or change history.
 - **AUD-004**: Integration failures MUST retain enough evidence for manual review, correction, and replay.
+- **AUD-005**: Rejected driver synchronization runs and their data-quality exception details MUST be auditable.
 
 ## Success Criteria *(mandatory)*
 
@@ -220,6 +238,11 @@ Management users need dashboards and reports for active drivers, license expiry,
 
 - **SC-001**: Authorized users can sign in and access role-appropriate platform areas with 100% of tested restricted actions blocked for unauthorized roles.
 - **SC-002**: Driver synchronization imports or validates at least 10,000 driver records while preserving data quality rules for HR Driver Code and license uniqueness.
+- **SC-002a**: The first release can be accepted when secure access, resource foundation, OTM driver synchronization, driver data quality controls, audit, and basic driver reporting are demonstrable together.
+- **SC-002b**: A driver synchronization test containing one missing HR Driver Code, one duplicate HR Driver Code, or one duplicate license number results in 0 records from that run becoming operational.
+- **SC-002c**: First-release OTM integration tests show 0 write-back attempts for driver updates, activations, or deactivations.
+- **SC-002d**: First-release reporting shows active drivers, rejected synchronization runs, data-quality exceptions, and license expiry using the latest accepted driver synchronization data.
+- **SC-002e**: Authorized users can run manual driver synchronization, and the platform records evidence of scheduled nightly full synchronization execution.
 - **SC-003**: Daily attendance users can record or upload attendance for a selected day and identify rejected entries with row-level reasons.
 - **SC-004**: Payroll preparation uses 0 unapproved attendance or KPI records in generated payroll snapshots.
 - **SC-005**: Management users can load primary dashboards in under 3 seconds for standard reporting periods.
@@ -230,9 +253,11 @@ Management users need dashboards and reports for active drivers, license expiry,
 
 ## Assumptions
 
-- The first deliverable is an enterprise platform specification covering TRMP as an umbrella feature; individual phase specifications may be created later for foundation, driver master, attendance, KPI, payroll, truck availability, assignments, OTM integration, reporting, security, and future expansion.
+- The first deliverable is an enterprise platform specification covering TRMP as an umbrella feature; the first buildable release is foundation plus driver master, and individual phase specifications may be created later for attendance, KPI, payroll, truck availability, assignments, OTM integration, reporting, security, and future expansion.
 - Drivers are the first operational resource to be implemented.
 - OTM is the source system for driver master data and later resource integrations unless a future phase identifies a different authoritative source.
+- OTM is read-only for the first buildable release; OTM write-back workflows are deferred to a later approved phase.
+- First-release driver synchronization includes manual execution and scheduled nightly full synchronization; incremental synchronization is deferred to a later approved phase.
 - HR owns the official HR Driver Code business process.
 - The platform is intended for internal business users across HR, Operations, Finance, Tracking, Management, Technology, and Operations Excellence.
 - Mobile-specific workflows are outside this initial umbrella specification unless introduced by a later phase.
